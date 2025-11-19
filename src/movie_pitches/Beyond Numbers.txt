@@ -1,0 +1,20 @@
+Logline: A brilliant 19th-century mathematician, burdened by her poetic lineage and societal constraints, defies expectations to collaborate with an eccentric inventor, ultimately envisioning a future where machines can compose music and create art, becoming the world's first computer programmer.
+
+Synopsis:
+
+Act I: The Burden of Genius
+  - Young Ada, a precocious child with a profound intellect, is torn between her mother's strict mathematical tutelage (designed to suppress her father Lord Byron's "madness") and her own imaginative, poetic leanings.
+  - She struggles with the limited roles available to women in Victorian society, feeling her vast potential stifled.
+  - A pivotal meeting with the eccentric inventor Charles Babbage and his Analytical Engine sparks a profound intellectual curiosity, offering Ada a glimpse of a world where her unique blend of logic and imagination can flourish.
+
+Act II: Forging the Future
+  - Ada begins her collaboration with Babbage, initially as a translator of an article about his machine, but quickly evolving into a visionary partner who sees beyond mere calculation.
+  - She faces skepticism from Babbage himself and other contemporaries who cannot grasp her expansive vision for the Analytical Engine's potential to manipulate symbols beyond numbers, leading to her concept of "poetical science."
+  - Despite personal challenges, including her health and the demands of her aristocratic life, Ada intensely pursues her work, developing the algorithm for Bernoulli numbers, widely considered the first computer program.
+  - Her intellectual partnership with Babbage deepens, marked by both shared breakthroughs and the frustration of the machine remaining largely unbuilt due to lack of funding.
+
+Act III: A Legacy Unseen (and Later Recognized)
+  - Ada completes her groundbreaking notes, articulating her revolutionary ideas about the Analytical Engine's capacity to create music, art, and more, laying the theoretical groundwork for modern computing.
+  - She grapples with the immediate lack of recognition for her profound insights, as the world is not yet ready for her vision, and the Analytical Engine remains a theoretical marvel.
+  - As her health declines, Ada reflects on her unique legacy, a blend of her father's poetic spirit and her mother's scientific rigor, realizing she has forged a path that will resonate far into the future.
+  - The film concludes with a poignant sense of her enduring impact, perhaps through a montage or epilogue, illustrating how her pioneering work was eventually recognized as the foundation of the digital age, cementing her status as the first computer programmer.
